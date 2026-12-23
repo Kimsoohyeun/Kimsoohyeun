@@ -4,8 +4,8 @@
 
 <a href="https://kimsoohyeun.github.io/"><img src="assets/omniscan.webp" width="540" alt="Isaac Sim 시뮬레이션에서 노란 로봇팔이 기댄 상자 더미를 치워 한 줄로 세우는 장면"></a>
 
-[![포트폴리오](https://img.shields.io/badge/포트폴리오_보기-F2B705?style=for-the-badge&logo=github&logoColor=111820)](https://kimsoohyeun.github.io/)
-[![공부 기록](https://img.shields.io/badge/공부_기록-111820?style=for-the-badge&logo=notion&logoColor=white)](https://pricey-jump-647.notion.site/Study-43fffff7e74381aba52de8c48347fc58)
+<a href="https://kimsoohyeun.github.io/"><img src="assets/btn-portfolio.svg" width="267" alt="포트폴리오 보기"></a>
+<a href="https://pricey-jump-647.notion.site/Study-43fffff7e74381aba52de8c48347fc58"><img src="assets/btn-notion.svg" width="267" alt="공부 기록 (Notion)"></a>
 
 ---
 
@@ -37,7 +37,7 @@
 
 ### 🛠️ Tech Stack
 
-**로봇 · 시뮬레이션**<br>
+**로봇 · 시뮬레이션** (ROS 2, MoveIt 2, Nav2는 시뮬레이션 실습)<br>
 ![Isaac Sim](https://img.shields.io/badge/Isaac_Sim-76B900?style=flat&logo=nvidia&logoColor=white)
 ![MuJoCo](https://img.shields.io/badge/MuJoCo-1F6FEB?style=flat)
 ![LeRobot](https://img.shields.io/badge/LeRobot_(ACT)-FFD21E?style=flat&logo=huggingface&logoColor=black)
@@ -63,19 +63,6 @@
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat&logo=ubuntu&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat&logo=pytest&logoColor=white)
-
----
-
-### 📚 Study Notes
-
-잘된 결과와 함께 실패한 이유도 적어 둡니다. 로봇 실습은 Isaac Sim 시뮬레이션에서 했습니다. 주제를 누르면 노트로 이동합니다.
-
-| 주제 | 해 본 것 |
-|---|---|
-| 👀 [물체 인식](https://pricey-jump-647.notion.site/p/II-2-II-3-YOLO-43fffff7e74381858184ff2d27fe5404) | 합성 이미지 600장으로 YOLO 학습. 검증 mAP50은 0.999였지만 새 장면에서 오탐이 나와 3D 위치로 걸러 냄 |
-| ✋ [로봇팔로 집기](https://pricey-jump-647.notion.site/p/II-5-43fffff7e7438173bcecf1c559e5cfdb) | 충돌 모양, 손가락 힘, 마찰 등 다섯 가지 원인을 고쳐 바나나와 머그를 들어 올림 |
-| 🗺️ [창고 자율주행](https://pricey-jump-647.notion.site/p/III-3-III-4-AMCL-Nav2-43fffff7e74381a4bd73fd757de2e4cc) | 라이다로 만든 지도 위에서 AMCL과 Nav2로 목표 3곳에 모두 도착 |
-| ⚡ [ROS 2 영상 전송](https://pricey-jump-647.notion.site/p/4-CPU-22-2-3-43fffff7e7438114ab31f9ca59a8576f) | 노드를 한 프로세스에 넣고 복사를 없애 CPU 사용률 22% → 2.3% |
 
 ---
 
