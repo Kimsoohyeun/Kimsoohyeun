@@ -1,6 +1,6 @@
 # 안녕하세요, 김수현입니다 👋
 
-**시뮬레이션과 현실의 차이를 좁히는 로봇 엔지니어** · 로보틱스 / 피지컬 AI R&D 지원
+**'왜 안 될까?'와 '어떻게 풀까?'에 집중하는 로봇 엔지니어** · 로보틱스 / 피지컬 AI
 
 <a href="https://kimsoohyeun.github.io/"><img src="assets/omniscan.webp" width="540" alt="Isaac Sim 시뮬레이션에서 노란 로봇팔이 기댄 상자 더미를 치워 한 줄로 세우는 장면"></a>
 
@@ -45,7 +45,7 @@
 ![MoveIt 2](https://img.shields.io/badge/MoveIt_2-4B5563?style=flat)
 ![Nav2](https://img.shields.io/badge/Nav2-4B5563?style=flat)
 
-**비전 · 학습**<br>
+**비전 · 써 본 것**<br>
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
 ![YOLO](https://img.shields.io/badge/YOLO-111F68?style=flat&logo=ultralytics&logoColor=white)
@@ -53,6 +53,16 @@
 ![SAM 2](https://img.shields.io/badge/SAM_2-0467DF?style=flat&logo=meta&logoColor=white)
 ![FoundationPose](https://img.shields.io/badge/FoundationPose-76B900?style=flat&logo=nvidia&logoColor=white)
 ![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=flat&logo=mediapipe&logoColor=white)
+![MMDetection](https://img.shields.io/badge/MMDetection-4B5563?style=flat)
+![Cascade Mask R-CNN](https://img.shields.io/badge/Cascade_Mask_R--CNN-4B5563?style=flat)
+![YOLOX](https://img.shields.io/badge/YOLOX-4B5563?style=flat)
+![Faster R-CNN](https://img.shields.io/badge/Faster_R--CNN-4B5563?style=flat)
+![EfficientDet](https://img.shields.io/badge/EfficientDet-4B5563?style=flat)
+
+**비전 · 공부한 것**<br>
+![CNN 구조 (VGG, ResNet, SENet)](https://img.shields.io/badge/CNN_구조-VGG_·_ResNet_·_SENet-161F2A?style=flat)
+![데이터 증강 (MixUp, CutMix, Mosaic)](https://img.shields.io/badge/데이터_증강-MixUp_·_CutMix_·_Mosaic-161F2A?style=flat)
+![카메라 3D 탐지 (StreamPETR 논문)](https://img.shields.io/badge/카메라_3D_탐지-StreamPETR_논문-161F2A?style=flat)
 
 **임베디드 · 개발**<br>
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
