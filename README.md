@@ -1,6 +1,6 @@
 # 안녕하세요, 김수현입니다 👋
 
-**'왜 안 될까?'와 '어떻게 풀까?'에 집중하는 로봇 엔지니어** · 로보틱스 / 피지컬 AI
+**'왜?'와 '어떻게?'에 집중하는 로봇 엔지니어** · 로보틱스 / 피지컬 AI
 
 <a href="https://kimsoohyeun.github.io/"><img src="assets/omniscan.webp" width="540" alt="Isaac Sim 시뮬레이션에서 노란 로봇팔이 기댄 상자 더미를 치워 한 줄로 세우는 장면"></a>
 
