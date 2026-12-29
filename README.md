@@ -20,6 +20,8 @@
 - 🔌 **[USB 단자 불량 판별 장치](https://github.com/Kimsoohyeun/usb-yolo-inspection)** (미니프로젝트): 광센서, YOLO26, 아두이노 LED를 이은 실물 검사 장치
 - 🚦 **[AI 4거리 교통경찰관](https://github.com/Kimsoohyeun/ai-traffic-police)** (4인 팀): 로봇팔 펌웨어, MQTT 브리지, 교차로 비전 담당. 통신이 2초 끊기면 팔이 스스로 길을 막음
 - 🏅 **LG화학 입자 형태 분석 해커톤** (2022, 5인 팀): **176팀 중 7위**
+- 🦆 **모두의연구소 DR4R** (참여 중): 모방학습과 강화학습 과정. 로봇은 [Microduck](https://github.com/pollen-robotics/microduck)을 사용
+- 🏁 **Superb AI × BDAI 해커톤** (참가 예정): 2027년 1월 18일 시작
 - 🎓 한국방송통신대학교 AI학과 (졸업예정)
 
 <table>
